@@ -37,3 +37,9 @@ Open the local URL printed by `php artisan serve`. No database migration is need
 - No real scanner integration, production authentication, or durable user data storage is included.
 
 Only use the published demo credentials. Do not enter real or sensitive data.
+
+## Publish on Render
+
+The repository includes a Dockerfile and Render Blueprint. In Render, choose **New → Blueprint**, connect `ghifaripg/multi-scanner-demo`, and deploy the `multi-scanner-demo` service. The Blueprint generates a fresh `APP_KEY` for the service and configures file-based sessions and cache. After the first build completes, the app is available at `https://multi-scanner-demo.onrender.com` (if that service name is available in Render).
+
+The included free service is intended for a portfolio demo. Render may spin it down after 15 minutes without traffic, and session data can disappear when the service restarts.
